@@ -1,2 +1,5 @@
 # Daniel-Maksimyuk
-CLAUDE.md
+
+Описание проекта пока не заполнено.
+
+Правила работы с Claude: [CLAUDE.md](CLAUDE.md).
